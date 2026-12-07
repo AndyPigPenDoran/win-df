@@ -1,18 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\a4qwi\\source\\repos\\df\\",
+  "WorkspaceRootPath": "D:\\Git\\win-df\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F36EAE2C-42AD-43EB-91CB-BABADAED6FF4}|df\\df.vcxproj|C:\\Users\\a4qwi\\source\\repos\\df\\df\\df.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{F36EAE2C-42AD-43EB-91CB-BABADAED6FF4}|df\\df.vcxproj|D:\\Git\\win-df\\df\\df.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{F36EAE2C-42AD-43EB-91CB-BABADAED6FF4}|df\\df.vcxproj|solutionrelative:df\\df.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F36EAE2C-42AD-43EB-91CB-BABADAED6FF4}|df\\df.vcxproj|C:\\Users\\a4qwi\\source\\repos\\df\\df\\argparse.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{F36EAE2C-42AD-43EB-91CB-BABADAED6FF4}|df\\df.vcxproj|solutionrelative:df\\argparse.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{F36EAE2C-42AD-43EB-91CB-BABADAED6FF4}|df\\df.vcxproj|D:\\Git\\win-df\\df\\argparse.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F36EAE2C-42AD-43EB-91CB-BABADAED6FF4}|df\\df.vcxproj|solutionrelative:df\\argparse.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F36EAE2C-42AD-43EB-91CB-BABADAED6FF4}|df\\df.vcxproj|C:\\Users\\a4qwi\\source\\repos\\df\\df\\argparse.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{F36EAE2C-42AD-43EB-91CB-BABADAED6FF4}|df\\df.vcxproj|solutionrelative:df\\argparse.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{F36EAE2C-42AD-43EB-91CB-BABADAED6FF4}|df\\df.vcxproj|D:\\Git\\win-df\\df\\argparse.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F36EAE2C-42AD-43EB-91CB-BABADAED6FF4}|df\\df.vcxproj|solutionrelative:df\\argparse.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,39 +30,41 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "argparse.cpp",
-              "DocumentMoniker": "C:\\Users\\a4qwi\\source\\repos\\df\\df\\argparse.cpp",
+              "DocumentMoniker": "D:\\Git\\win-df\\df\\argparse.cpp",
               "RelativeDocumentMoniker": "df\\argparse.cpp",
-              "ToolTip": "C:\\Users\\a4qwi\\source\\repos\\df\\df\\argparse.cpp",
+              "ToolTip": "D:\\Git\\win-df\\df\\argparse.cpp",
               "RelativeToolTip": "df\\argparse.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-28T08:16:09.665Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "argparse.h",
-              "DocumentMoniker": "C:\\Users\\a4qwi\\source\\repos\\df\\df\\argparse.h",
+              "DocumentMoniker": "D:\\Git\\win-df\\df\\argparse.h",
               "RelativeDocumentMoniker": "df\\argparse.h",
-              "ToolTip": "C:\\Users\\a4qwi\\source\\repos\\df\\df\\argparse.h",
+              "ToolTip": "D:\\Git\\win-df\\df\\argparse.h",
               "RelativeToolTip": "df\\argparse.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-11-28T08:15:29.602Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "df.cpp",
-              "DocumentMoniker": "C:\\Users\\a4qwi\\source\\repos\\df\\df\\df.cpp",
+              "DocumentMoniker": "D:\\Git\\win-df\\df\\df.cpp",
               "RelativeDocumentMoniker": "df\\df.cpp",
-              "ToolTip": "C:\\Users\\a4qwi\\source\\repos\\df\\df\\df.cpp",
+              "ToolTip": "D:\\Git\\win-df\\df\\df.cpp",
               "RelativeToolTip": "df\\df.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFIAAABQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-28T08:09:28.399Z",
               "EditorCaption": "",
