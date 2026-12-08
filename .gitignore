@@ -66,3 +66,23 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+.vs/ProjectSettings.json
+.vs/VSWorkspaceState.json
+.vs/df.slnx/FileContentIndex/
+.vs/df.slnx/v17/
+.vs/df.slnx/v18/ipch/AutoPCH/276bb650faf60874/
+.vs/df.slnx/v18/ipch/AutoPCH/909b74c946da8871/
+.vs/df/CopilotIndices/17.14.1733.12456/
+.vs/slnx.sqlite
+.vs/win-df/
+df/x64/Debug/winnt.h.obj.dt.module.json.command
+.vs/df.slnx/v18/.suo
+.vs/df.slnx/v18/Browse.VC.db
+.vs/df.slnx/v18/Browse.VC.db-shm
+.vs/df.slnx/v18/Browse.VC.db-wal
+.vs/df.slnx/v18/DocumentLayout.backup.json
+.vs/df.slnx/v18/DocumentLayout.json
+.vs/df/CopilotIndices/18.12.1621.32413/SemanticSymbols.db
+.vs/df/CopilotIndices/18.12.1621.32413/SemanticSymbols.db-shm
+.vs/df/CopilotIndices/18.12.1621.32413/SemanticSymbols.db-wal
+.vs/df.slnx/v18/Browse.VC.opendb

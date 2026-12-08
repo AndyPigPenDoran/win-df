@@ -6,12 +6,25 @@
 #include <algorithm>
 #include <cctype>
 #include <Windows.h>
+#include <Winnetwk.h>
+#include <vector>
 #include "argparse.h"
+
+#pragma comment(lib, "Mpr.lib")
+
+struct net_drives {
+	std::string local;
+	std::string remote;
+};
 
 bool human_readable = false;
 
-std::string show_info(const std::string& drive) {
+std::string show_info(const std::string& drive, const std::string& shareName) {
 	std::string rootPath = drive + ":\\";
+	if (!shareName.empty()) {
+		rootPath = shareName + "\\";
+	}
+
 	int mb_gb = (1024 * 1024);
 	std::string MB_GB = "M";
 
@@ -38,7 +51,57 @@ std::string show_info(const std::string& drive) {
 	}
 }
 
+std::string get_drive_share(const std::string& drive, const net_drives* all_net_drives, int nd_count) {
+	for (int i = 0; i < nd_count; i++) {
+		std::string test_drive = drive + ":";
+
+		if (all_net_drives[i].local == test_drive) {
+			return all_net_drives[i].remote;
+		}
+	}
+	return "";
+}
+
 void process_drives(const std::string& drive) {
+
+	HANDLE hEnum;
+	net_drives all_net_drives[26];
+	int nd_count = 0;
+
+	if (WNetOpenEnum(RESOURCE_CONNECTED, RESOURCETYPE_ANY, RESOURCEUSAGE_CONNECTABLE, NULL, &hEnum) == NO_ERROR) {
+		BYTE ucBuffer[0x4000];
+
+		for (;;) {
+			DWORD dwCount = -1, dwBufferSize = sizeof(ucBuffer);
+			int enum_rc = WNetEnumResource(hEnum, &dwCount, ucBuffer, &dwBufferSize);
+
+			if (enum_rc == NO_ERROR) {
+				DWORD dwIdx;
+				NETRESOURCE* lpNr = (NETRESOURCE*)ucBuffer;
+
+				for (dwIdx = 0; dwIdx < dwCount; dwIdx++) {
+					NETRESOURCE* lpItem = &lpNr[dwIdx];
+					std::wstring ws(lpItem->lpRemoteName);
+					std::string shareName = std::string(ws.begin(), ws.end());
+					std::wstring wsLocal(lpItem->lpLocalName); // ? lpItem->lpLocalName : L"");
+					std::string localName = std::string(wsLocal.begin(), wsLocal.end());
+					net_drives nd;
+					nd.local = localName;
+					nd.remote = shareName;
+					all_net_drives[nd_count] = nd;
+					nd_count++;
+				}
+
+				continue;
+			}
+
+			break;
+		}
+
+		int dummy = WNetCloseEnum(hEnum);
+	}
+
+
 	DWORD drives = 2048;
 	char lpBuffer[2048];
 	DWORD test;
@@ -51,7 +114,8 @@ void process_drives(const std::string& drive) {
 		std::string thisDrive = lpBuffer + idx;
 		thisDrive = thisDrive[0];
 		if (thisDrive == drive || drive == "*") {
-			std::string output = show_info(thisDrive);
+			std::string share = get_drive_share(thisDrive, all_net_drives, nd_count);
+			std::string output = show_info(thisDrive, share);
 
 			if (!output.empty()) {
 				all_disks[drive_count] = output;
@@ -70,6 +134,8 @@ void process_drives(const std::string& drive) {
 	else {
 		std::cout << "No drives found.\n";
 	}
+
+
 }
 
 int main(int argc, char* argv[])
